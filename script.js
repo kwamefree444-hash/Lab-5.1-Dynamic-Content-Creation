@@ -40,7 +40,10 @@ if (name === "" || Number.isNaN(price) || price <= 0) {
     const removeButton = document.createElement("button");
     removeButton.textContent = "Remove Product";
     removeButton.addEventListener("click", removeItem);  
-    
+    item.appendChild(removeButton);        // put the button in the list item
+    updateTotalPrice(price);                   // update the total
+    productNameInput.value = "";     // empty the name box
+    productPriceInput.value = "";    // empty the price box
 }
 
 addProductButton.addEventListener("click", addProduct);
