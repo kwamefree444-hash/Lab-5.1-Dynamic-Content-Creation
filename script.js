@@ -36,6 +36,11 @@ if (name === "" || Number.isNaN(price) || price <= 0) {
     item.textContent = `${name} - $${price.toFixed(2)} `;
     item.dataset.price = price;
     cart.appendChild(item);
+
+    const removeButton = document.createElement("button");
+    removeButton.textContent = "Remove Product";
+    removeButton.addEventListener("click", removeItem);  
+    
 }
 
 addProductButton.addEventListener("click", addProduct);
