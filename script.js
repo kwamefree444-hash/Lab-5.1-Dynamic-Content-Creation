@@ -32,6 +32,12 @@ if (name === "" || Number.isNaN(price) || price <= 0) {
     return;            
     }
 
+    const item = document.createElement("li");
+    item.textContent = `${name} - $${price.toFixed(2)} `;
+    item.dataset.price = price;
+    cart.appendChild(item);
 }
 
 addProductButton.addEventListener("click", addProduct);
+
+
