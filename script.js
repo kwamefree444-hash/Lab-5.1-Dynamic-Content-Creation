@@ -19,3 +19,11 @@ function removeItem(event) {
     updateTotalPrice(-price);
     item.remove();
 }
+
+
+// Function to add a Product
+
+function addProduct() {
+    const name = productNameInput.value.trim();   
+    const price = Number(productPriceInput.value); 
+}
