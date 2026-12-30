@@ -26,4 +26,12 @@ function removeItem(event) {
 function addProduct() {
     const name = productNameInput.value.trim();   
     const price = Number(productPriceInput.value); 
+
+if (name === "" || Number.isNaN(price) || price <= 0) {
+    alert("Invalid Input");   
+    return;            
+    }
+
 }
+
+addProductButton.addEventListener("click", addProduct);
